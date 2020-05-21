@@ -58,7 +58,7 @@ In order to use this plug-in with Zorro, several DLLs need to be manually copied
 
 |**In Lib Folder As**|**Copied to Zorro Plugin Folder As**|**Description**
 |----------------------|--------------------------------|---------------------|
-|TDAmeritradeZorro.dll|TDAmeritrade.dll|Main broker plug-in|
+|TDAmeritrade.dll|TDAmeritrade.dll|Main broker plug-in|
 |Microsoft.Data.Sqlite (v 1.1.1)|Microsoft.Data.Sqlite|Microsoft Sqlite ADO.NET library|
 |sqlite3.dll|sqlite3.dll|Native Sqlite library|
 |DBLib.dll|DbLib.dll|Data access library for Sqlite|
@@ -77,12 +77,12 @@ Below is a view of the Zorro plug-in folder after the required files have been c
 The plug-in is written entirely in C#. The codebase is extensively documented making modifications easy for any programmer with a background in the C# language.
 
 ## Getting Started
-Prior to using this plug-in, the user should create a TD Ameritrade brokerage account funded with a minimum of USD $2000.00. See https://www.tdameritrade.com to open a new account. This account should have margin, option, and Forex privileges.
+Prior to using this plug-in, the user should create a TD Ameritrade brokerage account funded with a minimum of USD $2000.00. See https://www.tdameritrade.com to open a new account. This account should have margin and option privileges.
 
 Once a TD Ameritrade account is opened, the user needs to create a developer application and obtain a consumer key (secret key) for that developer application. This is an essential step. The plug-in will not operate without a consumer key, and a consumer key cannot be obtained without first creating a developer application.
 
 ### Obtaining a Consumer Key
-Obtaining a consumer key is an essential step in using this Broker Plug-In. A consumer key is enteedr into the User ID input textbox of the LogIn section on the Zorro window. Without a consumer key this plug-in will not work. Follow these steps to create a consumer key.
+Obtaining a consumer key is an essential step in using this Broker Plug-In. A consumer key is entered into the User ID input textbox of the LogIn section of the Zorro window. Without a consumer key this plug-in will not work. Follow these steps to create a consumer key.
 
 #### Register as a Developer with TD Ameritrade
 Go to the TD Ameritrade Developer Home Page at:
@@ -118,7 +118,7 @@ You will next be taken to a page with a form where you will enter your username 
   <img height="400" src="https://github.com/cwford/TDAmTrade_Zorro_Plugin/blob/master/Documentation/Images/email_password.png">
 </p>
 
-You will then receive an e-mail message with a link that, when clicked, takes you to your profile page on the TD Ameritrade Developer site. Enter a password of your chcoosing (that complies with the required guidelines) and add or modify any other information you wish.
+You will then receive an e-mail message with a link that, when clicked, takes you to your profile page on the TD Ameritrade Developer site. Enter a password of your choosing (that complies with the required guidelines) and add or modify any other information that you wish.
 
 
 <p align="center">
@@ -128,7 +128,7 @@ You will then receive an e-mail message with a link that, when clicked, takes yo
 Once you have entered that password, and made any changes, click the blue button at the bottom left of the page marked <strong>Save and login as XXX</strong>, where <strong>XXX</strong> is your username.
 
 
-You will then go to a page which confirms that the changes you just made have been saved. On the tool bar of this page the link which reads <strong>My Apps</strong>.
+You will then go to a page which confirms that the changes you just made have been saved. On the tool bar of this page click the link which reads <strong>My Apps</strong>.
 
 
 
@@ -148,7 +148,7 @@ On the <strong>Add App</strong> page you are next shown, enter information about
 
 <strong>NOTE:</strong> The name of the app can only be 15 characters with no spaces. Also, use the callback URL, http://127.0.0.1.
 
-Place any descriptive information you desire in the textbox for the purpose of your app. Then click the blue <strong>Create App</strong> button at the bottom left of the form.
+Place any descriptive information about your app in the textbox for the purpose. Then click the blue <strong>Create App</strong> button at the bottom left of the form.
 
 
 
@@ -202,7 +202,7 @@ The following data that must be present in the Settings file:
 
 
 ## Using the TD Ameritrade Broker Plug-in
-If you have not done so already, copy TDAmeritrade.dll to the Zorro plug-in directory at ../Zorro/Plugin. Open the Zorro executable to bring up the main trading window.
+If you have not done so already, copy all required DLLs to the Zorro plug-in directory at ../Zorro/Plugin. Open the Zorro executable to bring up the main trading window. See
 
 <p align="center">
   <img src="https://github.com/cwford/TDAmTrade_Zorro_Plugin/blob/master/Documentation/Images/zorro_main.png">
