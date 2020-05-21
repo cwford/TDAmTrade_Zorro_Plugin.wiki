@@ -322,7 +322,7 @@ This plug-in implements the following broker commands which can be called from a
 |SET_VERBOSITY| 4008 |Verbosity Level|Set the diagnostic verbosity level. See [Verbosity level](https://github.com/cwford/TDAmTrade_Zorro_Plugin#error-messages) for more.|
 |SET_TESTMODE| 4010 |1 = Enable<br>0 = Disable|Entable or disable plug-in test mode.|
 |SET_SELL_SELL_SHORT| 4012 | 1 = Cancel<br>2 = Adjust<br>3&nbsp;=&nbsp;Do&nbsp;nothing|Tell the plug-in what to do with a SELL order placed for more shares of an asset than user currently owns. Normally, TD Ameritrade will issue a SELL order for the shares currently owned and a SELL SHORT order for the balance of shares but will not return an order number for the SELL SHORT trade. Zorro will not be able to track this SHORT position.|
-|SET_LANGUAGE|4014|Resource name, i.e. "es-NZ"|Set the language used by the plug-in. The language file must exist.|
+|SET_LANGUAGE|4014|Resource file name, i.e. "es-NZ"|Set the language used by the plug-in. The language file must exist.|
 
 
 Supplemental commands are entered in a script as: brokerCommand(Command #, Parameter). See [brokerCommand](https://manual.zorro-project.com/brokerplugin.htm) for more.
