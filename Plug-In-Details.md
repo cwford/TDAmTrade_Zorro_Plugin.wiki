@@ -43,7 +43,7 @@ The plug-in is dependent upon the 3rd party library, <em>DllExport</em>, which c
 When installing <em>DllExport</em> a configuration screen will pop-up. You can simply press the **Apply** button to accept the default configuration of <em>DllExport</em>.
 
 #### Sqlite Dependencies
-The plug-in uses Sqlite as an embedded database. Microsoft.Data.Sqlite, sqlite3.dll, and DBLib.dll should all be copied to the Zorro PlugIn directory to support the plug-in's reliance on Sqlite.
+The plug-in uses Sqlite as an embedded database. Microsoft.Data.Sqlite and sqlite3.dll should be copied to the Zorro PlugIn directory to support the plug-in's reliance on Sqlite.
 
 **NOTE:** Only Microsoft.Data.Sqlite version 1.1.1 works and has been tested with this plug-in. Later versions will resolve all namespaces but produce runtime dependency errors.
 
@@ -62,7 +62,7 @@ The DLLs are in the Lib folder of the project.
 **NOTE:** These three files must be present in the Zorro plug-in folder for this plug-in to work.
 
 ### Caution
-The developer found several instances where even commonly used methods from standard Windows .NET libraries did not interact well with the DllExport library. When that occurred, different means of accomplishing the same task were tried until one was found that worked. Other developers should be cautious in using Windows classes or methods they are familiar with in this plug-in. Extensive testing is necessary to confirm that any additions to this plug-in, which rely on classes not already used in this plug-in, actually work. Most often, the problem results from an inability to load a DLL, so all required DLLs should be copied to the Zorro PlugIn folder..
+The developer found several instances where even commonly used methods from standard Windows .NET libraries did not interact well with the DllExport library. When that occurred, different means of accomplishing the same task were tried until one was found that worked. Other developers should be cautious in using Windows classes or methods they are familiar with in this plug-in. Extensive testing is necessary to confirm that any additions to this plug-in, which rely on classes not already used in this plug-in, actually work. Most often, problems result from an inability to load a DLL, so all required DLLs should be copied to the Zorro PlugIn folder.
 
 ### Documentation
 The code for this plug-in is extensively documented with one exception. The JSON objects returned from the TD Ameritrade API are not well-documented because there is little documentation to be found about these objects and their many properties. They are, however, converted into .NET class objects by a JSON converter and the information the Zorro trading engine needs from them is then extracted.
