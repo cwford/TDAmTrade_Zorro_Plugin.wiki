@@ -18,9 +18,9 @@
 </p>
 
 ## Overview
-TDAmTrade is a 32-bit broker plug-in for Zorro, allowing the Zorro trading engine to communicate with TD Ameritrade using the TD Ameritrade REST API. This plug-in is free for non-commercial use. With it, you can use Zorro to automatically trade stocks, ETFs and options through a TD Ameritrade brokerage account.
+TDAmTrade is a broker plug-in for Zorro, allowing the Zorro trading engine to communicate with TD Ameritrade through the TD Ameritrade REST API. This plug-in is free for non-commercial use. With it, you can use Zorro to automatically trade stocks, ETFs and options with a TD Ameritrade brokerage account.
 
-**Please note that you cannot trade indices (except through ETFs), futures, future options, or currency pairs (Forex) using this plug-in. The TD Ameritrade API does not allow for the trading of these instruments at the present time.**
+**Please note that you cannot trade indices (except through ETFs), futures, future options, or currency pairs (Forex) using this plug-in. The TD Ameritrade API does not allow for the trading of these financial instruments at the present time.**
 
 The following Zorro broker methods are implemented:
 
