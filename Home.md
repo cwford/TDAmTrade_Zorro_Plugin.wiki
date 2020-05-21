@@ -5,7 +5,7 @@
   <strong>Version 1.0</strong>
 </p>
 <p align="center">
-  <em><strong>A TD Ameritrade Broker Plug-In for Zorro written in C#.</strong></em>
+  <em><strong>A C# TD Ameritrade Broker Plug-In for Zorro.</strong></em>
 </p>
 
 <p align="center">
