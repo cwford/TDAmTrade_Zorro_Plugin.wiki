@@ -48,18 +48,18 @@ The plug-in uses Sqlite as an embedded database. Microsoft.Data.Sqlite, sqlite3.
 **NOTE:** Only Microsoft.Data.Sqlite version 1.1.1 works and has been tested with this plug-in. Later versions will resolve all namespaces but produce runtime dependency errors.
 
 #### DLLs Copied to Zorro
-The Visual Studio solution for building the plug-in copies the following four files to the Zorro Plugin Folder:
+The Visual Studio solution for building the plug-in copies the following three files to the Zorro Plugin Folder:
 
 |**In Visual Studio Solution**|**Copied to Zorro Plugin Folder As**|**Description**
 |----------------------|--------------------------------|---------------------|
 |TDAmeritrade.dll|TDAmeritrade.dll|Main broker plug-in|
 |Microsoft.Data.Sqlite (v 1.1.1)|Microsoft.Data.Sqlite|Microsoft Sqlite ADO.NET library|
-|sqlite3.dll|sqlite3.dll|Native Sqlite library|
-|DBLib.dll|DbLib.dll|Data access library for Sqlite|
+|sqlite3.dll|sqlite3.dll|Native Sqlite 3 library|
 
-You can find TDAmeritrade.dll in the target directory of your solution. The other DLLs are in the Lib folder of the project.
 
-**NOTE:** These four files must be present in the Zorro plug-in folder for this plug-in to work.
+The DLLs are in the Lib folder of the project.
+
+**NOTE:** These three files must be present in the Zorro plug-in folder for this plug-in to work.
 
 ### Caution
 The developer found several instances where even commonly used methods from standard Windows .NET libraries did not interact well with the DllExport library. When that occurred, different means of accomplishing the same task were tried until one was found that worked. Other developers should be cautious in using Windows classes or methods they are familiar with in this plug-in. Extensive testing is necessary to confirm that any additions to this plug-in, which rely on classes not already used in this plug-in, actually work. Most often, the problem results from an inability to load a DLL, so all required DLLs should be copied to the Zorro PlugIn folder..
