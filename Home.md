@@ -287,7 +287,7 @@ Regardless of its simplicity, all of the major features of the plug-in are exerc
 6. Press the **Trade** button to run the script.
 7. Depending upon the verbosity and diagnostics level (you can change both in the script), you will see a fair amount of information printed in the message window as the script runs.
 8. Make sure you allow the script to finish, or you could be in a situation where orders exist on TD Ameritrade that have not been canceled.
-9. When the script has finished running, check your TD Ameritrade account to double-check that no orders have been orphaned once the script ends, and that all orders have been canceled.
+9. When the script has finished running, check your TD Ameritrade account to double-check that no orders have been orphaned once the script ends, and that all orders have been canceled. If any orders have not been canceled, manually cancel them.
 
 While the testing script is running, please be sure the box at the far right end of the status textbox is green. This will tell you that you are connected to TD Ameritrade.
 
