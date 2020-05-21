@@ -52,7 +52,8 @@ The following Zorro broker methods are implemented:
 
 &ast;NOTE: The **BrokerStop** method is **not implemented.**
 
-###Copy DLLs to Zorro PlugIn Folder
+
+### Copy DLLs to Zorro PlugIn Folder
 
 In order to use this plug-in with Zorro, several DLLs need to be manually copied from the **Lib** folder of this GitHub project to the Zorro **Plugin** folder. 
 
