@@ -18,7 +18,7 @@
 </p>
 
 ## Overview
-TDAmTrade_Zorro_Plugin is a 32-bit broker plug-in for Zorro, allowing it to communicate with TD Ameritrade using the TD Ameritrade REST API. This plug-in is free for non-commercial use. With this plug-in, you can use Zorro to automatically trade stocks, ETFs and options through your TD Ameritrade brokerage account.
+TDAmTrade is a 32-bit broker plug-in for Zorro, allowing it to communicate with TD Ameritrade using the TD Ameritrade REST API. This plug-in is free for non-commercial use. With it, you can use Zorro to automatically trade stocks, ETFs and options through your TD Ameritrade brokerage account.
 
 **Please note that you cannot trade indices (except through ETFs), futures, future options, or currency pairs (Forex) using this plug-in. The TD Ameritrade API does not allow for the trading of these instruments at the present time.**
 
@@ -45,8 +45,8 @@ The following Zorro broker methods are implemented:
 * **SHOW_RESOURCE_STRING** (Show a globalized resource string from the plug-in)
 * **REVIEW_LICENSE** (Display the plug-in license and force re-acceptance)
 * **GET_ASSET_LIST** (Retrieve a list of subscribed to assets)
-* **GET_TEST_ASSETS** (Get the test assets included in the Settings file. See [Setting file](https://github.com/cwford/TDAmTrade_Zorro_Plugin#initializing-the-settings-file) for more.)
-* **SET_VERBOSITY** (Set the diagnostic verbosity level. See [Verbosity level](https://github.com/cwford/TDAmTrade_Zorro_Plugin#error-messages) for more.)
+* **GET_TEST_ASSETS** (Get the test assets included in the Settings file. See [Setting file](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/home#initializing-the-settings-file) for more.)
+* **SET_VERBOSITY** (Set the diagnostic verbosity level. See [Verbosity level](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/home#error-messages) for more.)
 * **SET_TESTMODE** (Set whether the plug-in is in testing mode.)
 * **SET_SELL_SELL_SHORT** (Set what to do if selling more shares of an asset than owned)
 
