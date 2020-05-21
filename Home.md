@@ -180,10 +180,10 @@ You need to create a Settings file to hold several application settings this bro
 
 ```javascript
 {
-   // The TD Ameritrade account currency units
+   // Your TD Ameritrade account currency units
     "currency" : "USD",
 
-    // The TD Ameritrade account number
+    // Your TD Ameritrade account number
     "tdaAccountNum" : "NNNNNNNNN",
 
     // The default language resource file
