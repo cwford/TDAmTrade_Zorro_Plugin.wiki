@@ -200,7 +200,7 @@ The following data that must be present in the Settings file:
 * **tdaAccountNum** - Your TD Ameritrade Account Number. This is not your consumer key.
 * **langResx** - The default language resource file (see [Globalization](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/Globalization) for a list of languages currently supported by the plug-in and for language specifications).
 * **testAssets** - The ticker symbols for assets that are used by the plug-in for self-diagnostic testing.
-
+hh
 **NOTE:** You can use typical C# comments in the Settings file and those lines will be ignored. Any other files related to this plug-in found in the Data directory should not be removed or altered, or the plug-in might not operate.
 
 
@@ -268,6 +268,8 @@ In the space provided, supply your answer to the security question, then click t
 Congratulations! You have now authenticated the Zorro TD Ameritrade plug-in. The Zorro trading engine, still in Demo mode, will continue to run through its self-diagnostic tests. When it is finished you may either consult the Zorro message window (you will probably need to expand it) or consult the log file at ../Zorro/Log/Zx_demo.log, where x is the number of the **Z strategy** you chose prior to pressing the **Trade** button.
 
 If the self-diagnostic tests exit with a failure, try running the tests again. While testing, each plug-in method is only given one chance to succeed, while in a 'Real' trading situation it might be given several chances. Multiple failures of the self-diagnostic test implies that something is incorrect with the set-up of this plug-in. One place to check is that your SETTINGS file has been created correctly. See the [Settings section](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/home/#initializing-the-settings-file) of this documentation for more information about the structure of the Settings file. Another place to check is that your TD Ameritrade brokerage account is set-up correctly and has funds in it. You can also check that you have placed the three DLLs needed by the plug-in in the Zorro PlugIn folder. See the section of this documentation on [copying DLLs files to the Zorro plug-in folder](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki#copy-dlls-to-zorro-plugin-folder) for more information.
+
+**NOTE:** Each time you run the internal self-diagnostic test (not the script) you will be asked to log-in with your TD Ameritrade brokerage account username and password. This is normal, since part of the test process is to determine whether you can authenticate yourself with the TD REST API Developer site.
 
 If the self-diagnostic test was successful, you will receive an output log that looks similar to the following:
 
