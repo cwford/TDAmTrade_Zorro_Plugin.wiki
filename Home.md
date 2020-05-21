@@ -41,6 +41,9 @@ The following Zorro broker methods are implemented:
 * **SET_SYMBOL** (Set the current asset symbol)
 * **SET_COMBO_LEGS** (For combination option orders)
 
+&ast;**NOTE**: The **BrokerStop** method is **not implemented.**
+
+
 **Supplemental BrokerCommands:**
 * **SHOW_RESOURCE_STRING** (Show a globalized resource string from the plug-in)
 * **REVIEW_LICENSE** (Display the plug-in license and force re-acceptance)
@@ -51,7 +54,7 @@ The following Zorro broker methods are implemented:
 * **SET_SELL_SELL_SHORT** (Set what to do if selling more shares of an asset than owned)
 * **SET_LANGUAGE** (Set the language used by the plug-in. See the section on [globalization](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/Globalization) for more.)
 
-&ast;**NOTE**: The **BrokerStop** method is **not implemented.**
+See the section of this documentation on [supplemental broker commands](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki#supplemental-broker-commands) for a description of these commands.
 
 
 ### Copy DLLs to Zorro PlugIn Folder
