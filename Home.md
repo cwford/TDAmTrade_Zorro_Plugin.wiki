@@ -349,7 +349,7 @@ For example, the command **brokerCommand(SET_VERBOSITY, 112)** (vLevel = 16 + 32
 This plug-in uses asset designators as described in the section [**IB Symbols**](https://manual.zorro-project.com/ib.htm) of the Zorro Manual. Asset lists and CSV asset files must conform to these symbol designators for trades to be successful.
 
 ### Modifying the Plug-In
-If you are planning to modify the plug-in, or wish to examine the plug-in's code, please first consult the section of this documentation entitled [Details About the Plug-in](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/Details-about-the-TD-Ameritrade-Zorro-Broker-Plug-In).
+If you are planning to modify the plug-in, or wish to examine the plug-in's code, please first consult the section of this documentation entitled [Details About the Plug-in](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/Plug-In-Details).
 
 ### Features
 This Zorro broker plug-in has the following features:
