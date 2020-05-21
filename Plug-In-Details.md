@@ -43,7 +43,7 @@ The plug-in is dependent upon the 3rd party library, <em>DllExport</em>, which c
 When installing <em>DllExport</em> a configuration screen will pop-up. You can simply press the **Apply** button to accept the default configuration of <em>DllExport</em>.
 
 #### Sqlite Dependencies
-The plug-in uses Sqlite as an embedded database, and Microsoft.Data.Sqlite should be copied to the Zorro PlugIn directory.
+The plug-in uses Sqlite as an embedded database. Microsoft.Data.Sqlite, sqlite3.dll, and DBLib.dll should all be copied to the Zorro PlugIn directory to support the plug-in's reliance on Sqlite.
 
 **NOTE:** Only Microsoft.Data.Sqlite version 1.1.1 works and has been tested with this plug-in. Later versions will resolve all namespaces but produce runtime dependency errors.
 
