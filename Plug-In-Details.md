@@ -13,7 +13,7 @@ The Zorro trading engine expects to be able to call entry points in a 32-bit bro
 
 Even given <em>DllExport</em>, there is also the question of how input and output parameters are passed to the broker plug-in methods called by the Zorro trading engine. Most input parameters to the broker plug-in methods are integer values which can be passed as int32 by the trading engine and received as int32 by the C# methods in the plug-in. But some of the input parameters, and all of the output parameters, passed are C++ pointers.
 
-C++ pointers, particularly when they point to double values, are sometimes represented as an array of doubles in managed code (C#). The first element of the array is at the address pointed to by the pointer passed to the C# method, so assigning a value to the first element should, in theory, place it at the memory location allocated for it by the Zorro trading engine.
+C++ pointers, particularly when they are double-word pointers to double values, are sometimes represented as an array of doubles in managed code (C#). The first element of the array is at the address pointed to by the pointer passed to the C# method, so assigning a value to the first element should, in theory, place it at the memory location allocated for it by the Zorro trading engine.
 
 The problem with using arrays of doubles, in lieu of pointers, is that it is difficult, if not impossible, to check for the validity of the addresses they point to. Ocassionally, Zorro will pass a null pointer when the C# code is expecting a valid address for the start of an array. Assigning a value to a null pointer results in a runtime error. Also, arrays in managed code are not represented in memory in the same way they are in unmanaged code.
 
