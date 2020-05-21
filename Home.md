@@ -205,7 +205,7 @@ hh
 
 
 ## Using the TD Ameritrade Broker Plug-in
-If you have not done so already, copy all required DLLs to the Zorro plug-in directory at ../Zorro/Plugin. Open the Zorro executable to bring up the main trading window. See the previous section [Copy DLLs](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki#copy-dlls-to-zorro-plugin-folder} for further information on which DLLs need to be present in the Zorro PlugIn folder.
+If you have not done so already, copy all required DLLs to the Zorro plug-in directory at ../Zorro/Plugin. Open the Zorro executable to bring up the main trading window. See the previous section [Copy DLLs](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki#copy-dlls-to-zorro-plugin-folder) for further information on which DLLs need to be present in the Zorro PlugIn folder.
 
 Once the DLLs have been copied to the Zorro PlugIn folder, open the main Zorro trading window.
 
