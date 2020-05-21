@@ -195,7 +195,7 @@ The following data that must be present in the Settings file:
 
 * **currency** - The account current (USD, EUR, JPY, etc).
 * **tdaAccountNum** - Your TD Ameritrade Account Number. This is not your consumer key.
-* **langResx** - The default language resource file (see [Globalization](cwford/TDAmTrade_Zorro_Plugin/wiki/Globalization) for a list of languages currently supported by the plug-in and for language specifications).
+* **langResx** - The default language resource file (see [Globalization](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/Globalization) for a list of languages currently supported by the plug-in and for language specifications).
 * **testAssets** - The ticker symbols for assets that are used by the plug-in for self-diagnostic testing.
 
 **NOTE:** You can use typical C# comments in the Settings file and those lines will be ignored. Any other files related to this plug-in found in the Data directory should not be removed or altered, or the plug-in might not operate.
