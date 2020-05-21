@@ -41,7 +41,7 @@ The following Zorro broker methods are implemented:
 * **SET_SYMBOL** (Set the current asset symbol)
 * **SET_COMBO_LEGS** (For combination option orders)
 
-**Supplemental BrokerCommands:****
+**Supplemental BrokerCommands:**
 * **SHOW_RESOURCE_STRING** (Show a globalized resource string from the plug-in)
 * **REVIEW_LICENSE** (Display the plug-in license and force re-acceptance)
 * **GET_ASSET_LIST** (Retrieve a list of subscribed to assets)
@@ -52,7 +52,7 @@ The following Zorro broker methods are implemented:
 
 &ast;NOTE: The **BrokerStop** method is **not implemented.**
 
-&ast;&ast;NOTE: Set below
+###Copy DLLs to Zorro PlugIn Folder
 
 In order to use this plug-in with Zorro, several DLLs need to be manually copied from the **Lib** folder of this GitHub project to the Zorro **Plugin** folder. 
 
