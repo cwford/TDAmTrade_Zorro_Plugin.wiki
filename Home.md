@@ -240,7 +240,7 @@ After accepting the plug-in, user license, you will see a TD Ameritrade authenti
   <img src="https://github.com/cwford/TDAmTrade_Zorro_Plugin/blob/master/Documentation/Images/auth_screen_1.png">
 </p>
 
-Enter your username and password.
+**Enter your username and password.**
 
 **NOTE:** This is the username and password of your TD Ameritrade brokerage account not the username and password of your Developer's App account. **This small browser window is for entering your TD Ameritrade username and password only. If you forget your username or password DO NOT use the buttons on this small window in an attempt to retrieve them. Instead, go to https://www.tdameritrade.com attempt to log-in and retrieve your lost credentials from the fullsize website.**
 
@@ -272,7 +272,7 @@ Congratulations! You have now authenticated the Zorro TD Ameritrade plug-in. The
 
 If the self-diagnostic tests exit with a failure, try running the tests again. While testing, each plug-in method is only given one chance to succeed, while in a 'Real' trading situation it might be given several chances. Multiple failures of the self-diagnostic test implies that something is incorrect with the set-up of this plug-in. One place to check is that your SETTINGS file has been created correctly. See the [Settings section](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/home/#initializing-the-settings-file) of this documentation for more information about the structure of the Settings file. Another place to check is that your TD Ameritrade brokerage account is set-up correctly and has funds in it. You can also check that you have placed the three DLLs needed by the plug-in in the Zorro PlugIn folder. See the section of this documentation on [copying DLLs files to the Zorro plug-in folder](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki#copy-dlls-to-zorro-plugin-folder) for more information.
 
-**NOTE:** Each time you run the internal self-diagnostic test (not the script) you will be asked to log-in with your TD Ameritrade brokerage account username and password. This is normal, since part of the test process is to determine whether you can authenticate yourself with the TD REST API Developer site.
+**NOTE:** Each time you run the internal self-diagnostic test (not the script) you will be asked to log-in with your TD Ameritrade brokerage account username and password. This is normal, since part of the test process is to determine whether you can authenticate yourself with the TD REST API Developer site. For assistance with this log-in process, refer to the previous section of this documentation on [authentication with your brokerage credentials](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki#authentication-using-your-broker-account-credentials).
 
 If the self-diagnostic test was successful, you will receive an output log that looks similar to the following:
 
