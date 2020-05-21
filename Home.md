@@ -267,7 +267,9 @@ In the space provided, supply your answer to the security question, then click t
 
 Congratulations! You have now authenticated the Zorro TD Ameritrade plug-in. The Zorro trading engine, still in Demo mode, will continue to run through its self-diagnostic tests. When it is finished you may either consult the Zorro message window (you will probably need to expand it) or consult the log file at ../Zorro/Log/Zx_demo.log, where x is the number of the **Z strategy** you chose prior to pressing the **Trade** button.
 
-If all self-diagnostic tests were successful, you will receive an output log that looks similar to the following:
+If the self-diagnostic test exits with a failure, try running in again. Each plug-in method is only given one chance to succeed, when under a 'Real' trading situation it might be given several chances. Multiple failures of the self-diagnostic test implies that something is incorrect with the set-up of this plug-in. One place to check is that your SETTINGS file has been created correctly. See the [Settings section](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/home/#initializing-the-settings-file) of this documentation for more information about the structure of the Settings file. You might also check that your TD Ameritrade brokerage account is set-up correctly and has funds in it.
+
+If the self-diagnostic test was successful, you will receive an output log that looks similar to the following:
 
 <p align="center">
   <img src="https://github.com/cwford/TDAmTrade_Zorro_Plugin/blob/master/Documentation/Images/success.png">
