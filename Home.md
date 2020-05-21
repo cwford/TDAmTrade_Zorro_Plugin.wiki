@@ -62,7 +62,7 @@ In order to use this plug-in with Zorro, several DLLs need to be manually copied
 |----------------------|--------------------------------|---------------------|
 |TDAmeritrade.dll|TDAmeritrade.dll|Main broker plug-in|
 |Microsoft.Data.Sqlite*|Microsoft.Data.Sqlite|Microsoft Sqlite ADO.NET library|
-|sqlite3.dll|sqlite3.dll|Native Sqlite library|
+|sqlite3.dll|sqlite3.dll|Native Sqlite 3 library|
 
 &ast;**NOTE:** Microsoft.Data.Sqlite must be version 1.1.1.
 
