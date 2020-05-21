@@ -8,23 +8,33 @@ This broker plug-in can be configured to support any language through the use of
 * German (Standard) **de**
 * Spanish (Spain) **es**
 
-**NOTE:** The French, German, and Spanish language resources are translated from English with Google Translate. They may not be the most accurate translations of the corresponding English language phrases. Native language speakers are encouraged to make changes to the appropriate language resource files, incorporate them into a new broker plugi-in for testing, and share them with the Zorro community.
+**NOTE:** The French, German, and Spanish language resources are translated from English with Google Translate. They may not be the most accurate translations of the corresponding English language phrases. Native language speakers are encouraged to make changes to the appropriate language resource files, incorporate them into a new broker plug-in for testing, and share them with the Zorro community.
 
 ## Where to Specify a Language
-You inform this plug-in of the language to use by appending a language specification to the **consumer key** entered into the User ID field of the Zorro trading engine window. See the documentation for information on [appending a language specification](https://github.com/cwford/TDAmTrade_Zorro_Plugin#using-the-td-ameritrade-broker-plug-in) to a **consumer key**. You can also [change the default langugae specification](https://github.com/cwford/TDAmTrade_Zorro_Plugin#initializing-the-settings-file) in the Settings file.
+You inform this plug-in of the language to use by appending a language specification to the **consumer key** entered into the User ID field of the Zorro trading engine window. See the documentation for information on [appending a language specification](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/home#using-the-td-ameritrade-broker-plug-in) to a **consumer key**. You can also [change the default language specification](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/home#initializing-the-settings-file) in the Settings file.
+
+In a script, you can specify which language for the plug-in to use by calling the SET_LANGUAGE command with the language specification as the 2nd argument:
+
+```javascript
+// Define the SET_LANGUAGE command number (4014)
+#define SET_LANGUAGE 4014
+
+// Set the language used by the plug-in to standard German
+brokerCommand(SET_LANGUAGE, "de")
+```
 
 ## Modifying and Adding Languages
-Globalization language support in this plug-in is achieved through the use of language-specific resource files. These resource files are located in the plug-in solution folder at ../Resources/xx-YY.resx, where xx is the two-letter language code and YY is the country or region code, if required. For example, **en-US** represents the English language as spoken in the United States, while **en-NZ** represents the English language as spoken in New Zealand. See [below](https://github.com/cwford/TDAmTrade_Zorro_Plugin/blob/master/Documentation/Languages.md#language-specifications) for a complete list of language specifications.
+Globalization language support in this plug-in is achieved through the use of language-specific resource files. These resource files are located in the plug-in solution folder at ../Resources/xx-YY.resx, where xx is the two-letter language code and YY is the country or region code, if required. For example, **en-US** represents the English language as spoken in the United States, while **en-NZ** represents the English language as spoken in New Zealand. See [below](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/Globalization#language-specifications) for a complete list of language specifications.
 
 **To modify an existing language resource file in Visual Studio:**
 1. Open the corresponding xx-YY.resx resource file.
 2. Make appropriate changes.
 3. Save and close the file.
 4. Re-build the solution.
-5. Copy the new DLL to the Zorro Plugin folder.
+5. Copy the new TDAmeritrade.dll to the Zorro Plugin folder.
 
 **To add a new language, follow these steps:**
-1. Create a new resource file in the **Resources** folder of the plug-in solution. It should be named xx-YY, where xx is the two-letter language code, and YY is the region or country code, if needed. See [below](https://github.com/cwford/TDAmTrade_Zorro_Plugin/blob/master/Documentation/Languages.md#language-specifications) for a complete list of language specifications.
+1. Create a new resource file in the **Resources** folder of the plug-in's Visual Studio solution. It should be named xx-YY, where xx is the two-letter language code, and YY is the region or country code, if needed. See [below](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/Globalization#language-specifications) for a complete list of language specifications.
 2. Copy the left-hand column of the "en-US.resx" file to the left-hand column of this new language resource file.
 3. Add translations of the middle column of the "en-US.resx" file to the middle column of this new language resource file.
 4. Save and close the file
