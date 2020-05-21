@@ -234,7 +234,7 @@ After clicking the **Trade** button, you will be asked to accept the license for
 
 ### Authentication Using Your Broker Account Credentials
 
-After accepting the plug-in, user license, you will see a TD Ameritrade authentication login window pop-up on your screen.
+After accepting the plug-in license, you will see a TD Ameritrade authentication login window pop-up on your screen.
 
 <p align="center">
   <img src="https://github.com/cwford/TDAmTrade_Zorro_Plugin/blob/master/Documentation/Images/auth_screen_1.png">
