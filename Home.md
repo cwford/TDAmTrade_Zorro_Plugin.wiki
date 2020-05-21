@@ -203,7 +203,9 @@ The following data that must be present in the Settings file:
 
 
 ## Using the TD Ameritrade Broker Plug-in
-If you have not done so already, copy all required DLLs to the Zorro plug-in directory at ../Zorro/Plugin. Open the Zorro executable to bring up the main trading window. See
+If you have not done so already, copy all required DLLs to the Zorro plug-in directory at ../Zorro/Plugin. Open the Zorro executable to bring up the main trading window. See the previous section [Copy DLLs](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki#copy-dlls-to-zorro-plugin-folder} for further information on which DLLs need to be present in the Zorro PlugIn folder.
+
+Once the DLLs have been copied to the Zorro PlugIn folder, open the main Zorro trading window.
 
 <p align="center">
   <img src="https://github.com/cwford/TDAmTrade_Zorro_Plugin/blob/master/Documentation/Images/zorro_main.png">
@@ -218,10 +220,10 @@ Make sure that you:
 
 **NOTE:** TD Ameritrade does not have a true Demo mode. The API does not support "paper trading." Placing the Zorro trading engine in Demo mode, and selecting the TD Ameritrade broker plug-in, causes the plug-in to authenticate the user and run through a number of self-diagnostic tests. **YOU MUST USE DEMO MODE THE FIRST TIME YOU RUN ZORRO WITH THIS PLUG-IN.**
 
-**LANGUAGE SPECIFICATION:** If you wish for the plug-in to provide messages in a language different from the default language enter the consumer key as: **consumer key**##**language specification** (the consumer key followed by two number signs followed by the lanugage specification). For example 12345ABC##es represents as consumer key of 12345ABC and a language of es (standard Spanish). See [Globalization](Documentation/Languages.md) for a list of languages currently supported by the plug-in and for language specifications.
+**LANGUAGE SPECIFICATION:** If you wish for the plug-in to provide messages in a language different from the default language enter the consumer key as: **consumer key**##**language specification** (the consumer key followed by two number signs followed by the lanugage specification). For example 12345ABC##es represents as consumer key of 12345ABC and a language of es (standard Spanish). See [Globalization](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/Globalization) for a list of languages currently supported by the plug-in and for language specifications.
 
 #### License Acceptance
-After clicking the **Trade** button, you will be asked to accept the license for this plug-in. This plug-in is available free, as non-commercial open-source software. The license is governed by the GNU LPL 3.0 license, with the addition of the Commons Clause restriction for non-commercial use and several addenda found at the end of the license. If you would like to use the plug-in for commercial purposes please contact the developer via the **Issues** section of this GitHub project. Please scroll down to read the license, and all of its addenda carefully before clicking the **I Accept** button.
+After clicking the **Trade** button, you will be asked to accept the license for this plug-in. This plug-in is available free, as non-commercial open-source software. The license is governed by the GNU LPL 3.0 license, with the addition of the Commons Clause restriction for non-commercial use and several addenda found at the end of the license. If you would like to use the plug-in for commercial purposes please contact the developer via the **Issues** section of this GitHub project. Please scroll down to read the license, and all of its addenda, carefully before clicking the **I Accept** button.
 
 <p align="center">
   <img src="https://github.com/cwford/TDAmTrade_Zorro_Plugin/blob/master/Documentation/Images/license.png">
@@ -235,7 +237,7 @@ After accepting the license, you will see a TD Ameritrade authentication login w
 
 Enter your username and password.
 
-**NOTE:** This is the username and password of your TD Ameritrade trading account not the username and password of your Developer's App account. 
+**NOTE:** This is the username and password of your TD Ameritrade brokerage account not the username and password of your Developer's App account. 
 
 Click the **Log in** button at the bottom left of the log-in form. The next screen you will see is part of a two-factor authentication system. You can choose to receive an authentication code on your cellphone, at the number you supplied when obtaining a TD Ameritrade trading account, or you can choose to answer a **security question.** 
 
@@ -255,7 +257,7 @@ If you choose to answer a **security question** click the **Can't get the text m
   <img src="https://github.com/cwford/TDAmTrade_Zorro_Plugin/blob/master/Documentation/Images/auth_screen_4.png">
 </p>
 
-In the space provide, supply your answer to the security question, then click the **Continue** button at the bottom left of the form. An access screen will appear showing the capabilities you have on the TD Ameritrade site via the REST API.
+In the space provided, supply your answer to the security question, then click the **Continue** button at the bottom left of the form. An access screen will appear showing the capabilities you have on the TD Ameritrade site via the REST API.
 
 <p align="center">
   <img src="https://github.com/cwford/TDAmTrade_Zorro_Plugin/blob/master/Documentation/Images/auth_screen_5.png">
@@ -270,7 +272,9 @@ If all self-diagnostic tests were successful, you will receive an output log tha
 </p>
 
 ### Diagnostic Script
-In the **Scripts** folder of this project you will find TDAmZorroTest.c, a Zorro script which runs a series of tests which determine how well Zorro communicates with this plug-in. The script is not a trading script nor is it sophisticated. Instead, it's a simple script that takes the testing assets you have placed in the SETTINGS file and cycles through BUYING shares of those assets at a distant LIMIT price, then exiting from those LONG positions, then SELLING shares of those assets at a distant LIMIT price, then exiting from those SHORT positions. Doing all of this twice. Regardless of its simplicity, all of the major features of the plug-in are exercised in communication with the Zorro trading engine. This test script runs for about 10 minutes before automatically shutting down. To run the test script, do the following:
+In the **Scripts** folder of this project you will find TDAmZorroTest.c, a Zorro script which runs another series of tests to determine how well Zorro communicates with this plug-in. The script is not a trading script nor is it sophisticated. Instead, it's a simple script that takes the testing assets you have placed in the SETTINGS file and cycles through BUYING shares of those assets at a distant LIMIT price, then exiting from those LONG positions, then SELLING shares of those assets at a distant LIMIT price, then exiting from those SHORT positions. Doing all of this twice.
+
+Regardless of its simplicity, all of the major features of the plug-in are exercised in communication with the Zorro trading engine. This test script runs for about 10 minutes before automatically shutting down. To run the test script, do the following:
 
 1. Place TDAmZorroTest.c in the Zorro/Strategy folder.
 2. Select the **Real** mode for Zorro.
@@ -278,17 +282,17 @@ In the **Scripts** folder of this project you will find TDAmZorroTest.c, a Zorro
 4. Select the TDAmZorroTest script from the script drop-down.
 5. Examine the script in edit mode, and make any changes you deem necessary
 6. Press the **Trade** button to run the script.
-7. Depending upon the verbosity and diagnostics level *you can change both in the script), you will see a fair amount of information printed in the message window as the script runs.
+7. Depending upon the verbosity and diagnostics level (you can change both in the script), you will see a fair amount of information printed in the message window as the script runs.
 8. Make sure you allow the script to finish, or you could be in a situation where orders exist on TD Ameritrade that have not been canceled.
 9. When the script has finished running, check your TD Ameritrade account to double-check that no orders have been orphaned once the script ends, and that all orders have been canceled.
 
-While the testing script is running, please be sure the box at the far right end of the status textbox is green. This will tell you that you are connected to TD Ameritrade. Also, while the script is running, and depending upon the VERBOSITY and DIAGNOSTIC levels you have set, you will see a number of messages from the Zorro trading engine and the TD Ameritrade plug-in in the message window.
+While the testing script is running, please be sure the box at the far right end of the status textbox is green. This will tell you that you are connected to TD Ameritrade.
 
-Remember this is not a real trading script, even though many, if not most, of the plug-in's interfacing with Zorro's trading engine and TD Ameritrade will be tested.
+Remember this is not a real trading script, even though many, if not most, of the plug-in's interfaces with Zorro's trading engine and TD Ameritrade will be tested.
 
 
 #### Limitations of Testing
-Testing is set-up to use trades that minimize financial risk. For example, LIMIT orders at improbable limit prices are placed, then immediately canceled, to test the BUY and SELL functions of the plug-in. Assets with extremely low prices are used, so that if a trade is entered, and not canceled, it will be ordinarily for less than USD $2.00. That does not mean that testing is without financial risk. You should recognize the financial risk inherent in any use of this plug-in, and take steps, accordingly, to minimize that risk. Such steps include, but are not limited to: maintaining a low account balance while testing, making sure your account privileges are correct, and [modifying the testing assets](https://github.com/cwford/TDAmTrade_Zorro_Plugin/blob/master/README.md#initializing-the-settings-file) used in the SETTINGS file, so they reflect assets with acceptably low prices for you.
+Testing is set-up to use trades that minimize financial risk. For example, LIMIT orders at improbable limit prices are placed, then immediately canceled, to test the BUY and SELL functions of the plug-in. Assets with extremely low prices are used, so that if a trade is entered, and not canceled, it will be ordinarily for less than USD $2.00. That does not mean that testing is without financial risk. You should recognize the financial risk inherent in any use of this plug-in, and take steps, accordingly, to minimize that risk. Such steps include, but are not limited to: maintaining a low account balance while testing, making sure your account privileges are correct, and [modifying the testing assets](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/home/#initializing-the-settings-file) used in the SETTINGS file, so they reflect assets with acceptably low prices for you.
 
 While both the self-diagnostic tests, and the testing script, may reveal no errors that does not guarantee that this broker plug-in will function without error or exception. Many factors (such as account privileges, account balance, asset type, and trade type) go into successful trading. It is your responsibility to determine that these factors are correct prior to entering into testing or into any live trading through this plug-in. **Remember that significant financial risk may accompany the use of this plug-in to trade financial instruments, and that by using this plug-in you fully accept this risk as your responsibility alone.**
 
