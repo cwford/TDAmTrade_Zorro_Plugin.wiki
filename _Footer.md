@@ -1,0 +1,1 @@
+&copy 2020 by Clyde W. Ford. All rights reserved.
