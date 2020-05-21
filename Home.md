@@ -49,6 +49,7 @@ The following Zorro broker methods are implemented:
 * **SET_VERBOSITY** (Set the diagnostic verbosity level. See [Verbosity level](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/home#error-messages) for more.)
 * **SET_TESTMODE** (Set whether the plug-in is in testing mode.)
 * **SET_SELL_SELL_SHORT** (Set what to do if selling more shares of an asset than owned)
+* **SET_LANGUAGE** (Set the language used by the plug-in. See the section on [globalization](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/Globalization) for more.)
 
 &ast;NOTE: The **BrokerStop** method is **not implemented.**
 
