@@ -239,7 +239,7 @@ After accepting the license, you will see a TD Ameritrade authentication login w
 
 Enter your username and password.
 
-**NOTE:** This is the username and password of your TD Ameritrade brokerage account not the username and password of your Developer's App account. 
+**NOTE:** This is the username and password of your TD Ameritrade brokerage account not the username and password of your Developer's App account. **This small browser window is for entering your TD Ameritrade username and password only. If you forget your username or password DO NOT use the buttons on this small window in an attempt to retrieve them. Instead, go to https://www.tdameritrade.com attempt to log-in and retrieve your lost credentials from the fullsize website.**
 
 Click the **Log in** button at the bottom left of the log-in form. The next screen you will see is part of a two-factor authentication system. You can choose to receive an authentication code on your cellphone, at the number you supplied when obtaining a TD Ameritrade trading account, or you can choose to answer a **security question.** 
 
