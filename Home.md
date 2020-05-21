@@ -281,7 +281,7 @@ If the self-diagnostic test was successful, you will receive an output log that 
 </p>
 
 ### Diagnostic Script
-In the **Scripts** folder of this project you will find TDAmZorroTest.c, a Zorro script which runs another series of tests to determine how well Zorro communicates with this plug-in. The script is not a trading script nor is it sophisticated. Instead, it's a simple script that takes the testing assets you have placed in the SETTINGS file and cycles through BUYING shares of those assets at a distant LIMIT price, then exiting from those LONG positions, then SELLING shares of those assets at a distant LIMIT price, then exiting from those SHORT positions. Doing all of this twice.
+In the **Scripts** folder of this project you will find **TDAmZorroTest.c**, a Zorro script which runs another series of tests to determine how well Zorro communicates with this plug-in. The script is not a trading script nor is it sophisticated. Instead, it's a simple script that takes the testing assets you have placed in the SETTINGS file and cycles through BUYING shares of those assets at a distant LIMIT price, then exiting from those LONG positions, then SELLING shares of those assets at a distant LIMIT price, then exiting from those SHORT positions. Doing all of this twice.
 
 Regardless of its simplicity, all of the major features of the plug-in are exercised in communication with the Zorro trading engine. This test script runs for about 10 minutes before automatically shutting down. Even when the test script is not buying or selling shares, for every tick it is still executing various broker methods To run the test script, do the following:
 
