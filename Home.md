@@ -107,7 +107,7 @@ After clicking this link a pop-up window with a registration form will appear. F
   <img height="500" src="https://github.com/cwford/TDAmTrade_Zorro_Plugin/blob/master/Documentation/Images/register_form.png">
 </p>
 
-After filing out the form, click on the blue button at the bottom left-hand part of the form that is labeled <strong>Create new account</strong>. You will next be taken to a login form that asks for your username and password. **NOTE:** The username and password asked for here is not the username and password of your TD Ameritrade brokerage account. It is the username and password of you developer account. 
+After filing out the form, click on the blue button at the bottom left-hand part of the form that is labeled <strong>Create new account</strong>. You will next be taken to a login form that asks for your username and password. **NOTE:** The username and password asked for here is not the username and password of your TD Ameritrade brokerage account. It is the username and password of your developer account. 
 
 But at this point you do not have a password for your developer account. So, click <strong>Forgot your password?</strong> at the bottom of the form.
 
@@ -225,7 +225,7 @@ Make sure that you:
 
 **NOTE:** TD Ameritrade does not have a true Demo mode. The API does not support "paper trading." Placing the Zorro trading engine in Demo mode, and selecting the TD Ameritrade broker plug-in, causes the plug-in to authenticate the user and run through a number of self-diagnostic tests. **YOU MUST USE DEMO MODE THE FIRST TIME YOU RUN ZORRO WITH THIS PLUG-IN.**
 
-**LANGUAGE SPECIFICATION:** If you wish for the plug-in to provide messages in a language different from the default language enter the consumer key as: **consumer key**##**language specification** (the consumer key followed by two number signs followed by the lanugage specification). For example 12345ABC##es represents as consumer key of 12345ABC and a language of es (standard Spanish). See [Globalization](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/Globalization) for a list of languages currently supported by the plug-in and for language specifications.
+**LANGUAGE SPECIFICATION:** If you wish for the plug-in to provide messages in a language different from the default language enter the consumer key as: **consumer key**##**language specification** (the consumer key followed by two number signs followed by the language specification). For example 12345ABC##es represents as consumer key of 12345ABC and a language of es (standard Spanish). See [Globalization](https://github.com/cwford/TDAmTrade_Zorro_Plugin/wiki/Globalization) for a list of languages currently supported by the plug-in and for language specifications.
 
 #### License Acceptance
 After clicking the **Trade** button, you will be asked to accept the license for this plug-in. This plug-in is available free, as non-commercial open-source software. The license is governed by the GNU LPL 3.0 license, with the addition of the Commons Clause restriction for non-commercial use and several addenda found at the end of the license. If you would like to use the plug-in for commercial purposes please contact the developer via the **Issues** section of this GitHub project. Please scroll down to read the license, and all of its addenda, carefully before clicking the **I Accept** button.
