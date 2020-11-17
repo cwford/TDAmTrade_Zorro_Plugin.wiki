@@ -26,7 +26,7 @@ To modify this broker plug-in do the following:
 1. Clone the repository or download the zip file
 2. Open the solution in a recent version of Visual Studio. Visual Studio 2019 was used during development.
 3. Make any required changes to the plug-in code.
-4. Double-check that you are building for an x86 (32-bit( platform.
+4. Double-check that you are building for an x86 (32-bit) platform.
 5. Double-check that the **unsafe** checkbox has been checked so the compiler will compile unmanaged code.
 6. Re-build the plug-in and eliminate any errors.
 7. Copy the plug-in to the Zorro plug-in folder.
