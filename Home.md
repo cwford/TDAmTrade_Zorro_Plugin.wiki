@@ -12,10 +12,6 @@
   Copyright &copy; 2020. Clyde W. Ford. All rights reserved.
 </p>
 
----
-<sup>&ast; For the purpose of this plug-in and its license the term **non-commercial use** means any use of this plug-in, without monetary charge, by a single individual only for that individual's trading of stocks and other assets through the TD Ameritrade REST API. The term **commercial use** means any use of this plug-in by one party (the first party), where a monetary fee is charged to other parties for using the plug-in separately, or as a component of other software provided by the first party, to trade stocks and other assets through the TD Ameritrade REST API.</sup>
----
-
 <p align="center">
   <strong style="font-size:9pt">Significant financial risks accompany the use of this<br>plug-in to trade securities and other financial instruments.<br>USE AT YOUR OWN RISK.</strong>
 </p>
@@ -24,6 +20,10 @@
 TDAmTrade is a broker plug-in for Zorro, allowing the Zorro trading engine to communicate with TD Ameritrade through the TD Ameritrade REST API. This plug-in is free for non-commercial use. With it, you can use Zorro to automatically trade stocks, ETFs and options with a TD Ameritrade brokerage account.
 
 **Please note that you cannot trade indices (except through ETFs), futures, future options, or currency pairs (Forex) using this plug-in. The TD Ameritrade API does not allow for the trading of these financial instruments at the present time.**
+
+---
+<sup>&ast; For the purpose of this plug-in and its license the term **non-commercial use** means any use of this plug-in, without monetary charge, by a single individual only for that individual's trading of stocks and other assets through the TD Ameritrade REST API. The term **commercial use** means any use of this plug-in by one party (the first party), where a monetary fee is charged to other parties for using the plug-in separately, or as a component of other software provided by the first party, to trade stocks and other assets through the TD Ameritrade REST API.</sup>
+---
 
 The following Zorro broker methods are implemented:
 
